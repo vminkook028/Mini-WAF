@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Blocked - Mini WAF</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #14141f;
+        color: #eee;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .box {
+        text-align: center;
+        background: #2b1a1a;
+        border: 2px solid #ff6b6b;
+        padding: 40px;
+        border-radius: 14px;
+        max-width: 450px;
+    }
+    h1 { color: #ff6b6b; font-size: 50px; margin-bottom: 0; }
+    h2 { color: #ff6b6b; }
+    p { color: #ddd; }
+    a { color: #7ee787; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="box">
+    <h1>🚫</h1>
+    <h2>Request Blocked</h2>
+    <p>{{ message }}</p>
+    <p><a href="/">← Go back home</a></p>
+</div>
+</body>
+</html>

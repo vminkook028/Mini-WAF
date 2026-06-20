@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Welcome</h1>
+<p class="subtitle">This is a demo web app protected by a custom-built Mini WAF middleware.</p>
+<p>Every request you send (search queries, login forms) passes through the WAF first, which scans for malicious patterns before your request reaches the app logic.</p>
+
+<div class="hint">
+    <b>Try attacking it:</b><br><br>
+    SQL Injection: <code>/search?q=' OR '1'='1</code><br><br>
+    XSS: <code>/search?q=&lt;script&gt;alert(1)&lt;/script&gt;</code><br><br>
+    Path Traversal: <code>/search?q=../../etc/passwd</code><br><br>
+    Then check the <a href="/dashboard">Live Dashboard</a> to see it logged!
+</div>
+{% endblock %}

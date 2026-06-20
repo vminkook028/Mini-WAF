@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+waf_logs.json
+.env
+venv/

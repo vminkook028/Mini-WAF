@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>🔍 Search Demo</h1>
+<p class="subtitle">A simple search box - try sending malicious input via the URL.</p>
+
+<form method="GET" action="/search">
+    <input type="text" name="q" placeholder="Search something..." value="{{ query|default('') }}">
+    <button type="submit">Search</button>
+</form>
+
+{% if query %}
+<div class="hint">You searched for: <code>{{ query }}</code></div>
+{% endif %}
+
+<div class="hint">
+    Try: <code>?q=&lt;script&gt;alert(1)&lt;/script&gt;</code> — it will be blocked by the WAF.
+</div>
+{% endblock %}
